@@ -1,3 +1,6 @@
+<p  align="center">
+       — my <a href="https://github.com/meomorry">moon</a>, my <a href="https://github.com/rio-zen">man</a> 𓍯𓂃𓏧♡
+ </p>
 
 <p
 <img width="300" height="320" alt="17020" src="https://github.com/user-attachments/assets/0d9b65ba-1ae2-45a8-a804-77cfe3bc29a0" />
