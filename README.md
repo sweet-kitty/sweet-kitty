@@ -1,9 +1,8 @@
 <p align="center">
-<img width="730" height="350" alt="17018" src="https://github.com/user-attachments/assets/0325b843-7fbf-4207-9fbe-8a2633c20635" />
+<img width="730" height="150" alt="17018" src="https://github.com/user-attachments/assets/0325b843-7fbf-4207-9fbe-8a2633c20635" />
 </p>
 
-<p align="center">
-<img width="300" height="320" alt="17032" src="https://github.com/user-attachments/assets/a9b3dd6e-7a7c-46ea-be33-f1d582e5b12c" />
+<p
 <img width="300" height="320" alt="17020" src="https://github.com/user-attachments/assets/0d9b65ba-1ae2-45a8-a804-77cfe3bc29a0" />
 </p>
 
