@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-<img width="250" height="183" alt="16993" src="https://github.com/user-attachments/assets/7d3cf199-ce65-4e50-877f-a5e4b300b997" />
-<img width="250" height="200" alt="16994" src="https://github.com/user-attachments/assets/6902e3e1-7b56-46fa-a477-f6cf06584595" />
+<img width="290" height="200" alt="16993" src="https://github.com/user-attachments/assets/7d3cf199-ce65-4e50-877f-a5e4b300b997" />
+<img width="290" height="200" alt="16994" src="https://github.com/user-attachments/assets/6902e3e1-7b56-46fa-a477-f6cf06584595" />
 </p>
 
 <img width="650" height="470" alt="16985" src="https://github.com/user-attachments/assets/09d461eb-d93d-4d16-bd04-e3d80899b276" />
