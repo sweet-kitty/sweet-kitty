@@ -2,8 +2,16 @@
        — my <a href="https://github.com/meomorry">moon</a>, my <a href="https://github.com/rio-zen">man</a> 𓍯𓂃𓏧♡
  </p>
 
+<p align="center">
+˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁𖥔 ݁˖˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁𖥔 ݁݁݁݁݁݁݁݁
+</p>
+
 <p
 <img width="300" height="320" alt="17020" src="https://github.com/user-attachments/assets/0d9b65ba-1ae2-45a8-a804-77cfe3bc29a0" />
+</p>
+
+<p align="center">
+-ˋˏ✄┈┈┈┈┈┈┈┈┈┈┈┈
 </p>
 
 <p align="center">
@@ -14,8 +22,16 @@
 <img width="650" height="470" alt="16985" src="https://github.com/user-attachments/assets/09d461eb-d93d-4d16-bd04-e3d80899b276" />
 
 <p align="center">
+⋆౨ৎ˚⟡˖ ࣪⋆౨ৎ˚⟡˖ ࣪⋆౨ৎ˚⟡˖ ࣪
+</p>
+
+<p align="center">
 <img width="260" height="208" alt="16992" src="https://github.com/user-attachments/assets/7d19c1e2-8a58-415e-a627-fd40dbc43eec" />
 <img width="260" height="208" alt="17053" src="https://github.com/user-attachments/assets/13c5a902-f32e-4017-a106-84d4cbae289e" />
+</p>
+
+<p align="center">
+‧₊˚ ⋅  𓐐𓎩 ‧₊˚ ⋅
 </p>
 
 <p align="center">
