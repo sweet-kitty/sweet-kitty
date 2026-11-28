@@ -12,4 +12,7 @@
 </p>
 
 <img width="650" height="470" alt="16985" src="https://github.com/user-attachments/assets/09d461eb-d93d-4d16-bd04-e3d80899b276" />
-<img width="200" height="126" alt="16992" src="https://github.com/user-attachments/assets/7d19c1e2-8a58-415e-a627-fd40dbc43eec" />
+
+<p align="center"
+<img width="400" height="326" alt="16992" src="https://github.com/user-attachments/assets/7d19c1e2-8a58-415e-a627-fd40dbc43eec" />
+</p>
