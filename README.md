@@ -1,9 +1,3 @@
-
 <p align="center">
-<img width="529" height="580" alt="14572" src="https://github.com/user-attachments/assets/4ba8ab47-ada0-4ed3-93b1-15667b2f57c4" />
+ <img width="200" height="26" alt="17007" src="https://github.com/user-attachments/assets/2e33bef1-991e-4035-a9b5-63e1870a96f6" />
 </p>
-
-
- <p  align="center">
-    — my <a href="https://github.com/meomorry">moon</a>, my <a href="https://github.com/rio-zen">man</a> 𓍯𓂃𓏧♡
- </p>
