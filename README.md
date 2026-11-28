@@ -3,7 +3,7 @@
 </p>
 
 <p align="left">
-<img width="290" height="301" alt="17032" src="https://github.com/user-attachments/assets/a9b3dd6e-7a7c-46ea-be33-f1d582e5b12c" />
+<img width="300" height="310" alt="17032" src="https://github.com/user-attachments/assets/a9b3dd6e-7a7c-46ea-be33-f1d582e5b12c" />
 <img width="288" height="300" alt="17020" src="https://github.com/user-attachments/assets/0d9b65ba-1ae2-45a8-a804-77cfe3bc29a0" />
 </p>
 
