@@ -31,7 +31,7 @@ $\color{white}{\text{˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁𖥔 ݁˖˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁
 </p>
 
 <p align="center">
-‧₊˚ ⋅  𓐐𓎩 ‧₊˚ ⋅
+$\color{black}{\text{‧₊˚ ⋅  𓐐}} \color{purple}{\text{𓎩 ‧₊˚ ⋅}}$
 </p>
 
 <p align="center">
