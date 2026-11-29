@@ -1,5 +1,5 @@
 <p  align="center">
-       — my <a href="https://github.com/meomorry">moon</a>, my <a href="https://github.com/rio-zen">man</a> 𓍯𓂃𓏧♡
+        — my <a href="https://github.com/meomorry">moon</a>, my <a href="https://github.com/rio-zen">man</a> 𓍯𓂃𓏧♡
  </p>
 
 <p align="center">
@@ -16,13 +16,13 @@ $\color{white}{\text{˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁𖥔 ݁˖˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁
 </p>
 
 <p align="center">
--ˋˏ✄┈┈┈┈┈┈┈┈┈┈┈┈
+$\color{blue}{\text{-ˋˏ✄┈┈┈┈┈┈┈┈┈┈}}$
 </p>
 
 <img width="650" height="470" alt="16985" src="https://github.com/user-attachments/assets/09d461eb-d93d-4d16-bd04-e3d80899b276" />
 
 <p align="center">
-⋆౨ৎ˚⟡˖ ࣪⋆౨ৎ˚⟡˖ ࣪⋆౨ৎ˚⟡˖ ࣪
+$\color{purple}{\text{⊹ ࣪ ﹏𓊝﹏𓂁﹏⊹ ࣪ ˖}}$
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@ $\color{white}{\text{˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁𖥔 ݁˖˖ ݁𖥔 ݁˖ 𐙚 ˖ ݁
 </p>
 
 <p align="center">
-$\color{dark purple}{\text{‧₊˚ ⋅  𓐐}} \color{purple}{\text{𓎩 ‧₊˚ ⋅}}$
+$\color{purple}{\text{‧₊˚ ⋅  𓐐𓎩 ‧₊˚ ⋅}}$
 </p>
 
 <p align="center">
