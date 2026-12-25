@@ -1,7 +1,7 @@
 <p align="center">
-ㅤㅤwip btw :33 
+ㅤㅤ. Im lazy to finished it btw... -_-
 </p>
 
 <p align="center">
-<img width="735" height="425" alt="18246" src="https://github.com/user-attachments/assets/e007e515-5d8c-476d-ad30-aa5a4b1fe6a9" />
+<img width="735" height="577" alt="19175" src="https://github.com/user-attachments/assets/db7db358-302f-45df-9aa7-a073fe1dee65" />
 </p>
